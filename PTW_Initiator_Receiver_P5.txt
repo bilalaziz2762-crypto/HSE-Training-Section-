@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+Who signs off the permit after ensuring all checks are in place?,Maintenance Engineer,Safety Representative,Area Operator,Supervisor on duty,C
+Who is responsible to ensure proper lock removal after job completion?,HSE Officer,Area Operator,Permit Issuer,Job Performer,B
+Who is responsible for ensuring that all hazards associated with the job are adequately identified before work begins?,Permit Authorizer,Permit Initiator,Job Performer,Area Operator,A
+If the permit authorizer lacks complete knowledge of the job they must:,Cancel the permit,"Obtain a Method Statement from the permit initiator",Approve without checking,Ignore the unknowns,B
+What is the role of the permit authorizer in relation to non-routine and critical jobs?,Leave them to the maintenance team,Ensure they are delayed until safe,Only monitor from a distance,"Ensure they are well planned and safely performed",D
+What operational precautions must the permit authorizer verify before work starts?,Budget approval,HR compliance,"Drainage, isolation, purging, blinding, ventilation, etc.",Procurement status,C
+Who verifies that UEL and LEL tests are conducted as per PTW procedure?,Permit Initiator,Maintenance Engineer,HSE Inspector,Permit Authorizer,D
+What is the primary responsibility of the permit authorizer regarding job hazards and isolations?,Approve permit without review,"Ensure all hazards and precautions are reviewed and in place",Focus only on documentation,Only check if the job is critical,B
+What should the permit authorizer do if unsure about PPE requirements for a specific job?,Approve permit without PPE,Ask contractor to decide,Ignore the requirement,"Refer to the HSE department for advice",D
+The permit authorizer ensures that permits are issued:,Based on contractor's preference,With no checks,"With all hazards and precautions verified",Only during office hours,C
+Which of the following must be obtained from the permit initiator if the authorizer has limited knowledge of the job?,Budget approval,Method Statement,Shift schedule,Inspection report,B
+Who must conduct a joint visit of the job site along with the area operator and maintenance person?,Permit Receiver,Job performer,Safety auditor,Site in-charge,A
+Who must be present full-time at the job site?,Any helper and one laborer,Permit initiator and PTW focal,"Job supervisor and contractor safety officer",Admin officer and clerk,C
+Who hands over the equipment/site to the maintenance person?,HSE Officer,Shift Engineer,Area Operator,Job Supervisor,C
+What must the maintenance person do with the tools before using them?,Take any available tools,"Inspect and ensure tools are fit for use",Request new tools only,Use contractor-supplied tools only,B
+What should the maintenance person do regarding the barricade after job completion?,Reinforce it permanently,Leave it as is,"Remove it and ensure housekeeping",Hand it over to the next team,C
+Why is it important to re-install blinds/rack outs after the job?,To meet documentation requirements,To prepare for the next job,"To restore the system to safe operational condition",To close the permit electronically,C
+A Cold Work Permit is issued for:,Work involving flame cutting and welding,Work that includes naked flames and sparks,"Work that does NOT involve any ignition sources or sparks",Only electrical repair works,C
+Which of the following jobs would typically require a cold work permit?,Welding of steel plates,"Scaffold erection",Electrical cable pulling,Gas cutting,B
+Which condition must a Cold Work Permit clearly indicate?,Fuel consumption of equipment,Location of nearest fire station,"Status of plant/equipment such as isolation, draining, depressurization",Timecard of workers,C
+For greasing of motors the appropriate permit is:,Electrical Work Permit,Cold Work Permit,Excavation Permit,No permit required,B
+What type of permit is required for brick masonry and plaster work?,Confined Space Entry Permit,Cold Work Permit,Excavation Permit,Hot Work Permit,B
+Which of the following jobs would fall under cold work permit scope?,Flame cutting of metal sheet,"Hydrotesting preparation",Live wire testing,Arc welding,B
+Who must issue a separate electrical work permit if LOTOTO is required during cold work?,Electrical permit authorizer,Safety officer,Environmental team,Equipment vendor,A
+What is the purpose of a fall arrest system?,Prevent workers from slipping,"Arrest a fall after it begins",Restrain movement to avoid a fall,Provide visibility at height,B
+Which component is NOT allowed as part of a personal fall arrest system?,Full body harness,Lanyard,Pole strap,Body belt,D
+What is the maximum arresting force allowed on an employee in a fall arrest system?,3600 pounds,1800 pounds,5000 pounds,2500 pounds,B
+When vertical lifelines are used for fall restraint what is the requirement?,A single lifeline for all workers,A double lifeline system,"Each worker must be attached to a separate lifeline",Lifelines are optional in fall restraint,C
+How often must scaffolds be inspected?,Every day,Weekly,"Every two weeks or after any alteration, weather change, or incident",Monthly,C
+What is the minimum proof-test tensile load for D-rings snap hooks and carabiners?,5000 pounds (22.2 kN),2000 pounds (8.8 kN),3600 pounds (16 kN),1800 pounds (8 kN),C
+When using vertical lifelines for fall restraint how should workers be attached?,All workers on one common line,"One person per lifeline",Two persons per lifeline,One person per ladder,B
+What must be ensured before issuing a Hot Work Permit in a confined space?,The operator is certified,The site is barricaded,"A gas test is done by a certified tester",A cold work permit is also attached,C
+What is the action if the explosivity meter reading is slightly above zero?,Proceed with caution,Recalibrate and continue,Allow work with PPE,"Hot work must not be issued",D
+Who is authorized to perform explosivity testing before issuing a Hot Work Permit?,Site Supervisor,Equipment Operator,"Certified Gas Tester",Safety Guard,C
+In case of Hot Work Permit extension what must be repeated?,Rewriting the whole permit,Toolbox talk,Lockout/tagout,"Explosivity test",D
+Why must confined spaces like fuel tanks and silos be cleaned and purged before hot work?,To make space for tools,To reduce job duration,"To eliminate flammable vapors and ensure safety",To allow more workers inside,C
+Which of the following must be ensured before entry into a confined space for hot work?,Painting of equipment,Fire tender on standby,Issuance of cold work permit,"Isolation and tagging",D
+What atmosphere testing must be done prior to hot work in confined spaces?,Only Oxygen level,Only Humidity,"UEL and LEL testing",CO2 levels,C
+If Ex-rated vacuum cleaners are not feasible what is the alternative cleaning method?,Blowing with compressed air,"Hosing down and allowing to drain",Covering dust with tarp,Spraying chemical suppressants,B
+Why is it important to control sparks and molten metal during cutting/welding in coal storage areas?,They create noise pollution,They can damage equipment,"They can ignite flammable material at a distance",They make area dirty,C

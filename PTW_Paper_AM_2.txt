@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+According to SECMC-HSE-SOP-027 what must workers be aware of before starting any permitted job?,Company policies and procedures,Weather and road conditions,"Scope of work and nature of job hazards",Salary and overtime policy,C
+Which of the following areas is not covered by the Permit to Work procedure according to section 2.1?,CMEC workshop confined space activity,OSOM construction sites,"Routine mining excavation without underground lines",Coal handling system,C
+In which workshop activities is a specific permit (like confined space electrical or lifting/rigging) still required?,Tonly & CMEC workshops,Canteen,IT Department,None of the above,A
+Which of the following activities are exceptions to PTW?,Electrical work in substations,Confined space work in workshops,"Routine mining excavation without underground utilities",Road construction in mining area,C
+What does ALARP stand for?,All Levels Are Risk Protected,As Low As Reasonably Practicable,void Loss and Risk Process,At Lowest Authorized Risk Point,B
+What is the main purpose of applying ALARP?,To avoid extra documentation,To eliminate all hazards completely,"To reduce risk considering cost, time, and effort",To bypass legal requirements,C
+The Permit Authorizer is responsible for:,Sending reports,Issuing fines,"Managing and overseeing specific area activities",Supervising first aid teams,C
+Leadman is:,Any trained worker,"Officially nominated maintenance supervisor authorized to receive permits",trained helper,A general contractor,B
+What is the key responsibility during handover preparation?,Packing tools,Reporting budget issues,"Ensuring smooth and safe transfer of work area between teams",Closing all pending tasks,C
+Atmosphere with oxygen below 19.5% is considered:,Toxic,Inflammable,Oxygen Deficient,Vacuum,C
+Oxygen deficient atmospheres are:,Safe to enter without PPE,"Immediately dangerous to life and health",Common in workshops,Monitored by finance team,B
+Physical Isolation includes:,Tagging,Replacement of material,"Removing pipe sections or applying lockout",Turning on lights,C
+Positive Isolation is:,Isolation marked with yellow paint,"Isolation with tags, multiple locks, and clear communication",Partial shutdown of equipment,Verbal instruction only,B
+What does Renewal/Extension of a PTW involve?,Restarting the job without check,Ignoring expired permits,"Reassessing conditions for continued safe work",Filing documents,C
+Risk is the measure of:,Equipment value,Time consumed,"Likelihood and consequence of an undesired event",Project duration,C
+Task Risk Assessment is done to:,Delay the task,Increase cost,"Identify hazards and decide controls",Record salary details,C
+Which boundary requires only qualified personnel with specific PPE to enter?,Public Zone,Flash Protection Boundary,Restricted Approach Boundary,Warning zone,C
+The Limited Approach Boundary:,Can be crossed by anyone,"Requires supervision or PPE for unqualified persons",Does not apply to confined spaces,Is for parking areas only,B
+What is the risk if someone enters a flash protection boundary unprotected?,Noise pollution,Sunburn,"Second-degree burns from arc flash",Slippery shoes,C
+Confined spaces are not designed for:,Tools,Continuous human occupancy,Storage,Water,B
+Hazards may affect:,Only people,Only environment,"People, assets, environment, and reputation",Only financial reports,C
+What does LEL refer to in a safety context?,Light Electrical Load,Lower Explosivity Limit,Load Entry Level,Licensed Electrical Line,B
+IA in the PTW system means:,Internal Audit,"Issuing Authority / Permit Issuer",Inspection Approval,Instrumentation Advisor,B
+P&ID stands for:,Process and Intake Diagram,Planning & Inspection Data,"Piping & Instrumentation Diagram",Pressure and Instrument Data,C
+SLD is the abbreviation for:,Switch Line Distribution,Single Line Diagram,Safety Lock Design,Site Load Description,B
+SWI is short for:,Site Work Integration,Standard Work Instruction,Safe Work Instructions,Supervisory Work Interface,C
+Who can initiate authorize and receive a work permit at SECMC site?,Any senior employee,Only Safety Officers,Only certified competent personnel,Department Manager only,C
+What does the evergreen list maintained by HSE represent?,List of safe tools,Daily job schedule,"Competent personnel for PTW roles",Approved chemicals,C
+Is having a Safe Work Instruction (SWI) enough to skip PTW?,Yes,No,Only for cold work,Only with written approval,B
+What is the shift duration mentioned for operations team to effectively implement PTW?,8 hours,10 hours,12 hours,24 hours,C
+Who must verify safety controls and countersign the permit in Non-Mining areas?,Admin Manager,"SECMC Maintenance Engineer / Leadman",Shift Supervisor,Contractor's Foreman,B
+For mining areas who can authorize both critical and non-critical permits?,Only SECMC engineers,Contractor's authorized person,Only the Safety Head,PTW committee,B
+In Self O&M areas who is allowed to initiate and authorize non-critical permits?,Separate personnel,Any maintenance helper,"One person can do both",Only HSE,C
+What PTW requirement is specified for scaffolding?,No requirement if used temporarily,Must be painted yellow,"Certified by scaffolding inspector with valid yellow tag",Can be signed off by any supervisor,C
+Before issuing a permit what must be discussed if chemicals are used?,Cleaning procedure,Material Safety Data Sheet (MSDS),Delivery method,Fire extinguisher availability,B
+How many work activities can a single permit cover?,All activities in a shift,Multiple jobs at a location,One job only,All jobs in an area,C
+Where must the physical permit be displayed during the job?,Permit office,Safety control room,"At a visible spot near the work area",Control panel room,C
+Before issuing a permit for a MOC-related job what must be available?,Verbal approval from manager,Any checklist,"Approved package or temporary repair form",Contractor's toolbox,C
+In Self O&M who is allowed to initiate and authorize all non-critical work permits?,Safety Officer,"Shift Engineer / Area Supervisor",Site Manager,Admin Officer,B
+Who is responsible for maintaining the hardcopy of closed permits after work completion?,Maintenance team,Admin only,"Operations or Admin",Permit Issuer,C

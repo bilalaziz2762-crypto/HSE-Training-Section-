@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+What type of permit is required for brick masonry and plaster work?,Confined Space Entry Permit,Cold Work Permit,Excavation Permit,Hot Work Permit,B
+Who must issue a separate electrical work permit if LOTOTO is required during cold work?,Electrical permit authorizer,Safety officer,Environmental team,Equipment vendor,A
+Which component is NOT allowed as part of a personal fall arrest system?,Full body harness,Lanyard,Pole strap,Body belt,D
+What is the maximum arresting force allowed on an employee in a fall arrest system?,3600 pounds,1800 pounds,5000 pounds,2500 pounds,B
+When using vertical lifelines for fall restraint how should workers be attached?,All workers on one common line,One person per lifeline,Two persons per lifeline,One person per ladder,B
+What must be ensured before issuing a Hot Work Permit in a confined space?,The operator is certified,The site is barricaded,A gas test is done by a certified tester,A cold work permit is also attached,C
+What is the action if the explosivity meter reading is slightly above zero?,Proceed with caution,Recalibrate and continue,Allow work with PPE,Hot work must not be issued,D
+Who is authorized to perform explosivity testing before issuing a Hot Work Permit?,Site Supervisor,Equipment Operator,Certified Gas Tester,Safety Guard,C
+In case of Hot Work Permit extension what must be repeated?,Rewriting the whole permit,Toolbox talk,Lockout/tagout,Explosivity test,D
+What atmosphere testing must be done prior to hot work in confined spaces?,Only Oxygen level,Only Humidity,UEL and LEL testing,CO2 levels,C
+At what minimum depth is an Excavation Work Permit required?,3 inches,6 inches,12 inches,4 inches,B
+Who must co-sign the Excavation Work Permit before starting the work?,Safety Officer only,Deputy Manager-Electrical only,"Master Layout Custodian, IT, Security & Deputy Manager-Electrical",HSE Engineer and HR,C
+What should be the initial method of digging near red concrete?,Use excavator,Use hand tools cautiously,Jackhammer allowed,Direct power tools,B
+What is required during nighttime excavations?,Warning cones only,Blinking warning lights and adequate lighting,Security personnel,Sirens,B
+Which materials can be used for shoring if wooden planks are unavailable?,3/8 inches Plastic sheets,3/8 inches Glass panels,3/8 inches steel sheets and scaffolding planks,3/8 inches Sandbags,C
+Who must co-sign the excavation permit besides Safety?,Store In charge,HR Officer,"Electrical, IT, Security",Medical Officer,C
+When is shoring or sloping mandatory?,Depth > 2 ft,If excavation is near trees,When depth exceeds wall distance,Any time supervisor feels,C
+Before issuing an Electrical Work Permit what must be confirmed first?,The cost of equipment,Whether the equipment is energized or de-energized,Technician availability,Voltage type,B
+Which one is not a type of live circuit work allowed without co-signing of Electrical Engineer?,Testing operation of control circuit,Bulb replacement,Circuit phasing,High voltage transmission line,D
+When working on energized HV/LV equipment (as last resort) who must authorize?,Safety Officer,Department Manager,General Manager + Manager E&I,Any AM Level Officer,C
+Which of the following jobs always requires an Electrical Work Permit?,Greasing of motor,Welding near a DB,Work near live electrical lines,Visual inspection of panel,C
+For live circuit work like clamp-on current testing who is the authorizing person?,GM E&I,Electrical Engineer only,Any AM & Above Permit Authorizer,Safety Representative,C
+For energized HV/LV work who must authorize and co-sign the permit?,Area Supervisor and Safety Officer,DM & AM (Mechanical),Relevant GM and Manager E&I,Permit Coordinator and HSE Head,C
+At 15 kV AC what is the Restricted Approach Boundary for exposed fixed parts?,2 ft 2 in (0.7 m),1.5 ft,3 ft,Avoid contact,A
+For DC voltage between 301V to 1kV what is the Restricted Approach Boundary for fixed parts?,1.5 ft,1.0 ft (0.3 m),Avoid contact,0.7 m,B
+What is the Limited Approach Boundary to exposed movable conductor for 301V–1kV (DC)?,0.3 m,3.0 m (10 ft),1.5 ft,Not specified,B
+Isolation is considered complete when:,Equipment is turned off,Control devices are locked,No control device can energize equipment,Tags are placed,C
+Double block and bleed requires:,One valve only,Two valves and a bleed valve,Electric isolation,Hose flushing,B
+What should you verify before removing isolation?,Supervisor presence,Lock colors,No personnel in danger zone,Time,C
+Which of the following is NOT a valid isolation method?,Disconnect switch,Selector switch,Manual breaker,Removing fuse,B
+How are locks identified?,By number only,Color coding,Employee label & serial number,Type of equipment,C
+What is the last step before normalizing isolations?,Remove tags,Remove personnel,Conduct housekeeping,Apply lock,C
+Where should LOTOTO lock info be displayed?,PTW log,Daily report,Tags,Toolbox Talk,C
+What is the total possible duration (validity + extension) for an Excavation Work Permit?,24 hours,12 hours,18 hours,20 hours,A
+Where is the first (original) copy of the permit kept during work?,Maintenance room,HSE Office,PTW board at SECMC designated station,Area Supervisor's desk,C
+How often are scheduled PTW audits required by all departments?,Weekly,Monthly,Quarterly,Bi-annually,B
+Who signs the permit as a token of complete understanding of safety requirements?,Area Operator,Maintenance Person,Permit Receiver,Permit Initiator,D
+In projects within facility premises who approves the special PTW protocol?,Permit Initiator,Contractor Lead,HSE Officer,Relevant Division Heads,D
+Who maintains the soft copy of the closed permit?,HSE Team,Project Team,Contractor Supervisor,Maintenance Team,D
+What happens after permit closure verification is complete?,Permit is sent to legal department,Permit is destroyed,"All three permit copies are stapled and signed off by Initiator & Receiver",Permit is filed digitally only,C

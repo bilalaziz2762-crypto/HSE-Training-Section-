@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+What is the minimum proof-test tensile load for D-rings snap hooks and carabiners?,5000 pounds (22.2 kN),2000 pounds (8.8 kN),3600 pounds (16 kN),1800 pounds (8 kN),C
+Why must confined spaces like fuel tanks and silos be cleaned and purged before hot work?,To make space for tools,To reduce job duration,"To eliminate flammable vapors and ensure safety",To allow more workers inside,C
+Which of the following must be ensured before entry into a confined space for hot work?,Painting of equipment,Fire tender on standby,Issuance of cold work permit,Isolation and tagging,D
+If Ex-rated vacuum cleaners are not feasible what is the alternative cleaning method?,Blowing with compressed air,"Hosing down and allowing to drain",Covering dust with tarp,Spraying chemical suppressants,B
+Why is it important to control sparks and molten metal during cutting/welding in coal storage areas?,They create noise pollution,They can damage equipment,"They can ignite flammable material at a distance",They make area dirty,C
+How long should fire watch remain after completion of hot work?,10 minutes,15 minutes,30 minutes,Until lunch break,C
+What is the main purpose of deploying fire watch after hot work?,Monitoring equipment usage,"Ensuring no smoldering or heating remains",Observing worker performance,Keeping record of work completion,B
+What is mandatory before any hot work is started inside a confined space like a fuel tank or coal silo?,Firefighting equipment,Electrical isolation,Job Safety Analysis (JSA),Spark-proof clothing,C
+Blazing and soldering operations fall under hot work category.,Use PPE only,Install lighting,"Ensure isolation and tagging",Spray water,C
+Why is ventilation system run before hot work starts near coal areas?,To cool down workers,To clear visible smoke,To circulate fresh paint smell,"To remove any dangerous airborne dust or gases",D
+What must be ensured after completing the hot work?,Equipment is collected,"Area is inspected for smoldering",Shift is over,Job card is signed,B
+What must be ensured before proceeding with hot work in coal storage area if vacuum cleaning is not possible?,Postpone the job,"Spray area with water and allow it to drain",Inform admin office,Proceed anyway,B
+Spoil piles must be placed at least how far from the edge of the excavation?,1 ft,0.6 m (2 ft),3 ft,0.3 m (1 ft),B
+Excavations closer to a wall than their depth must be:,Filled immediately,Left open,"Shored or excavated with slope",Approved by management,C
+Excavations greater than 5 ft require:,Security fencing only,Only barricading,Confined Space Entry Work Permit,Daily toolbox talk,C
+Who must co-sign work permits for de-energized circuits from 440V to 1000V?,GM Operations,Permit Coordinator,Electrical Engineer,Fire Watch,C
+Who must authorize high voltage de-energized circuit work above 1000V (e.g. transformers)?,Safety Supervisor,"Manager Utilities + Electrical Engineer",Technician + Safety Officer,HSE Manager,B
+In live electrical work situations whose presence is mandatory at site?,Electrician,HSE Supervisor,Permit Coordinator,Electrical Engineer (DM/AM E&I),D
+What is the required co-signing authority for work on de-energized circuits in classified areas?,Permit Coordinator,Electrical Supervisor only,Respective Managers or their designate,Area Supervisor,C
+What is the Limited Approach Boundary for fixed circuit parts at 480V AC?,0.3 m,1.5 m,1.0 m (3 ft 6 in),Avoid contact,C
+What defines proximity work near live circuits?,Work directly touching live wires,"Work near energized but exposed conductors",Work at any voltage level,Any electrical work,B
+What is NOT considered an isolation device?,Disconnect switch,Manual circuit breaker,Push button,Fuse removal,C
+What should be done before work begins after isolation?,Sign the PTW,Check the weather,Try to energize the equipment,Ask supervisor,C
+What is the minimum hydraulic isolation method?,Double block and bleed,Lock out only,Single block valve,Blind flange,C
+When is single block valve NOT acceptable?,For low-risk routine work,Equipment flushing,"Toxic material involved",Line draining,C
+What must be checked after applying LOTOTO?,If valve is clean,If equipment re-energizes,If tools are nearby,If permit is closed,B
+Before applying LOTOTO which document should be referred to?,SOP on Risk Assessment,SLD/P&ID,Fire Plan,Evacuation Route,B
+How many copies of a work permit are typically used according to SECMC procedure?,One,Two,Three,Four,B
+Who is responsible for briefing the maintenance person about specific hazards in the work area?,Permit Receiver,Area Operator,Permit Initiator,Contractor Supervisor,C
+When is 3rd party crane inspection required?,After 1 year,After lifting 10 loads,Before mobilization to SECMC site,Only in emergencies,C
+What information must be on each sling?,Purchase date,Inspector's name,"Safe working load and serial number",Lifting supervisor name,C
+What defines proximity work near live circuits?,Work directly touching live wires,"Work near energized but exposed conductors",Work at any voltage level,Any electrical work,B
+Who can enter the Flash Protection Boundary?,Any visitor,Employee without PPE,"Only trained person with arc-rated PPE and task justification",Admin staff only,C
+Before starting the job the maintenance person must ensure that:,Area operator has left the site,"All isolations, locks, and tags are in place",Permit is verbally approved,Job performer is present,B
+What is the first safety step before starting hot work in confined spaces (tanks/silos)?,Conduct fire drill,"Conduct Job Safety Analysis (JSA) & gas test",Apply paint to surfaces,Ensure water supply,B
+What should be done if the job scope changes during excavation?,Inform HR,"Stop work, re-issue permit & get approvals",Ignore and proceed,Only inform Safety verbally,B
+What should be considered during method statement preparation?,Equipment color,"Safer alternatives in method or timing",Operator availability,Project budget only,B
+Critical work includes:,Water testing,Gardening,"Working on live electrical circuits",Painting,C
+JSA is mandatory before working:,Under sunlight,Near generators,Inside confined spaces,On boundary wall,C
+Which rigging practice is correct?,Modify slings if needed,Repair damaged slings on site,"Use 3rd party certified rigging gears",Use unmarked slings,C

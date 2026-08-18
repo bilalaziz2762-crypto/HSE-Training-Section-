@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+What is the permit authorizer's role in regard to contractor activities?,Review contractor salary slips,"Monitor work permit procedures in contractor functions",Sign off contractor equipment list,Audit contractor training,B
+The permit authorizer should ensure that work is carried out:,According to personal experience,With full reliance on contractors,"As per PTW procedure and safety plan",Without delay even if controls are missing,C
+Who is responsible for ensuring the work team understands the nature of the job before starting?,Permit Authorizer,Area Operator,Permit Receiver,Safety Officer,C
+The permit receiver must ensure the team receives proper instructions and training on:,Fire drills only,"Permit to Work (PTW) system",Mechanical tools,Emergency evacuation only,B
+Who must conduct a joint visit of the job site along with the area operator and maintenance person?,Permit Receiver,Job performer,Safety auditor,Site in-charge,A
+What safety discussion must the permit receiver conduct before starting work?,D-level,Safety patrol,"Toolbox Talk (TBT)",Permit renewal meeting,C
+The TBT conducted by the permit receiver should cover:,Job schedule and worker's pay,"Job scope, potential hazards, and permit contents",Medical fitness of workers,Vehicle parking zones,B
+The permit receiver must ensure that what is placed at the job site?,First aid kit,Soft copy of PTW,"Hard copy of the permit",Permit authorizer's ID,C
+The permit receiver is responsible to ensure all precautionary measures are:,"In place before starting the job",Noted by safety department,Delayed until the work begins,Decided by job performer,A
+What must the maintenance person do with the tools before using them?,Take any available tools,"Inspect and ensure tools are fit for use",Request new tools only,Use contractor-supplied tools only,B
+When the equipment is restored to normal condition what must be done with the locks and tags?,Ignore them,Add more locks,Transfer them to the next shift,"Remove them",D
+Who is required to sign the work permit with initials for proper identification?,Only the permit receiver,"Permit initiator, authorizer, and receiver",Maintenance person and job performer,Any two available persons,B
+The maintenance person is responsible for ensuring the work area is:,"Safe, clean, and barricade-free after work completion",Left untouched,Reassigned to another team,Used for other work simultaneously,A
+Which of the following jobs would typically require a cold work permit?,Welding of steel plates,"Scaffold erection",Electrical cable pulling,Gas cutting,B
+Which of the following is NOT covered under cold work permit?,Paint job,Carpenter work without sparks,"Electrical panel servicing",Shrubs and bush cutting,C
+Manual material loading and offloading by hand requires:,Hot Work Permit,Cold Work Permit,Excavation Permit,Confined Space Entry Permit,B
+For greasing of motors the appropriate permit is:,Electrical Work Permit,Cold Work Permit,Excavation Permit,No permit required,B
+What additional procedure must be followed if cold work involves equipment that needs lockout/tagout?,Confined space rescue plan,Firefighting drill,"LOTOTO procedure and separate electrical work permit",Gas freeing certification,C
+Which of the following jobs would fall under cold work permit scope?,Flame cutting of metal sheet,"Hydrotesting preparation",Live wire testing,Arc welding,B
+A cold work permit excludes:,Physical inspection of motors,Scaffold dismantling,"Hot bolting with flame torch",Equipment greasing,C
+What type of work permit is required for civil works like leveling and grading?,Hot Work Permit,Excavation Permit,Cold Work Permit,Electrical Work Permit,C
+Which job specifically requires a cold work permit and not a hot work permit?,Painting using flammable thinners,Gas cutting of pipe,"Equipment maintenance outside maintenance yard (non-electrical, non-hot)",Electrical transformer repair,C
+What is the minimum breaking strength required for lanyards and vertical lifelines used in fall arrest systems?,3600 pounds,4000 pounds,5000 pounds,6000 pounds,C
+What is the purpose of a fall arrest system?,Prevent workers from slipping,"Arrest a fall after it begins",Restrain movement to avoid a fall,Provide visibility at height,B
+What must D-rings snap hooks and carabiners be proof-tested to?,2200 pounds,3600 pounds,5000 pounds,2500 pounds,B
+When vertical lifelines are used for fall restraint what is the requirement?,A single lifeline for all workers,A double lifeline system,"Each worker must be attached to a separate lifeline",Lifelines are optional in fall restraint,C
+Who is allowed to direct the erection alteration or dismantling of scaffolds?,Any SECMC employee,Safety officer,"On-site certified scaffold supervisor",Maintenance foreman,C
+How often must scaffolds be inspected?,Every day,Weekly,"Every two weeks or after any alteration weather change or incident",Monthly,C
+What is the minimum proof-test tensile load for D-rings snap hooks and carabiners?,5000 pounds (22.2 kN),2000 pounds (8.8 kN),3600 pounds (16 kN),1800 pounds (8 kN),C
+What type of tag should be used during the erection or dismantling of scaffolding?,Green,Red,Yellow,Blue,B
+What is the maximum arresting force allowed on the employee?,3600 pounds,5000 pounds,2500 pounds,1800 pounds,D
+Which item ensures the status of scaffolding is visible during erection use or dismantling?,Safety poster,Warning lights,"Scaffold tag (Red, Yellow, Green)",Radio announcement,C
+What is required for inspecting scaffold materials?,Once after dismantling,During use only,Only before use,"Before, during, and after erection",D
+Which of the following activities requires a Hot Work Permit?,Greasing motors,Painting with a brush,"Electrical welding",Manual offloading of materials,C
+Which of the following jobs is NOT covered by a Hot Work Permit?,Blazing,"Brick masonry",Grit blasting,Hot riveting,B
+When should an explosivity test be conducted before hot work?,"Immediately before work starts",One day before the work,After the permit is closed,After cleaning the site,A
+What is the purpose of explosivity testing?,To ensure pressure release,"To identify the presence of explosive gases",To detect noise levels,To measure temperature,B
+Which of the following is an example of a hot work activity?,Leveling soil,Shrub cutting,"Electrical welding",Applying lubricant,C
+Which type of electrical equipment requires a Hot Work Permit?,Water-proof equipment,"Non-intrinsically safe equipment",Vapor-proof equipment,Hand tools,B
+Why must confined spaces like fuel tanks and silos be cleaned and purged before hot work?,To make space for tools,To reduce job duration,"To eliminate flammable vapors and ensure safety",To allow more workers inside,C

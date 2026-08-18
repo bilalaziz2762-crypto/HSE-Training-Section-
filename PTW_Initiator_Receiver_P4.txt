@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+What is the primary purpose of the Permit to Work (PTW) procedure?,To maintain equipment records,To control site access,"To safeguard workers and equipment, and prevent fires",To assign duties to workers,C
+Who issues the work permit for jobs covered in the PTW procedure?,The worker carrying out the job,Any employee on site,"Qualified personnel only",Security team,C
+Why is it essential to issue a permit before work starts?,To speed up the task,To reduce documentation,"To ensure safety and hazard awareness",To reduce labor cost,C
+Work permits are required for:,Office meetings,"All jobs listed under the PTW document",Traveling to site,Email communications,B
+What risk does the PTW procedure help to prevent?,Budget cuts,"Fire incidents",Fuel consumption,Site expansion,B
+One of the goals of the PTW procedure is to:,Increase production rate,Avoid technical breakdowns,"Ensure work is done in the safest manner",Train all workers,C
+A PTW must be issued:,Only after work is completed,Only during night shifts,"Before the job begins",For administrative work,C
+The Permit to Work procedure is applicable to:,Only senior managers,Only electrical work,"All maintenance, repair, construction, and plant modification jobs",Office documentation,C
+Who is covered under this Permit to Work procedure?,Only SECMC supervisors,Only contractors,"SECMC employees and contractors",Only construction workers,C
+The scope of this procedure includes:,Road maintenance only,"All areas under SECMC's Boundary limit",Only office-based tasks,Only emergencies,B
+What does ALARP stand for?,All Levels Are Risk Protected,"As Low As Reasonably Practicable",void Loss and Risk Process,At Lowest Authorized Risk Point,B
+Who initiates the permit request?,Safety officer,"Permit Initiator",Watchtower guard,Contractor helper,B
+Who ensures safe execution of work in a specific facility?,"Maintenance Engineer / Leadman",Watchman,Security officer,Driver,A
+Who performs the maintenance job as per the permit?,Firewatch,Project engineer,"Maintenance Person",Safety observer,C
+A Competent Person is:,New trainee on site,"Someone with training, skills, knowledge, and authorization",Any supervisor,Visitor on site,B
+Which of the following is NOT a confined space?,Silo,Tank,"Open field",Vault,C
+Positive Isolation is:,Isolation marked with yellow paint,"Isolation with tags, multiple locks, and clear communication",Partial shutdown of equipment,Verbal instruction only,B
+Validity Period refers to:,The time a permit is stored in file,Time between lunch and dinner,"Duration for which permit remains active",Expiry of worker license,C
+The Limited Approach Boundary:,Can be crossed by anyone,"Requires supervision or PPE for unqualified persons",Does not apply to confined spaces,Is for parking areas only,B
+What is the risk if someone enters a flash protection boundary unprotected?,Noise pollution,Sunburn,"Second-degree burns from arc flash",Slippery shoes,C
+Confined spaces are not designed for:,Tools,"Continuous human occupancy",Storage,Water,B
+Flash protection boundary is the:,Nearest to the hazard,"Farthest boundary where burn risk still exists",Electrical switchboard only,Maintenance zone,B
+UEL stands for:,Upper Energy Limit,Unsafe Entry Level,"Upper Explosivity Limit",Unloaded Electrical Load,C
+DB in electrical systems refers to:,Data Block,"Distribution Board",Designated Boundary,Dual Battery,B
+LV stands for:,Local Valve,"Low Voltage",Load Voltage,Level Variation,B
+Which regulation covers Scaffolding safety standards?,29 CFR 1926.1101,29 CFR 1910.120,"29 CFR 1926.451",29 CFR 1926.503,C
+If a specific scenario is not addressed in the PTW procedure what should be done?,Wait for management approval,Ignore the permit requirement,"Treat as a special case and consult HSE if needed",Use a general checklist,C
+Who is responsible for understanding the work scope and associated hazards?,Only the Permit Initiator,Only the Receiver,Only the Maintenance Person,"Initiator, Authorizer, Receiver & Maintenance Person",D
+Who can initiate authorize and receive a work permit at SECMC site?,Any senior employee,Only Safety Officers,"Only certified competent personnel",Department Manager only,C
+Who can authorize critical permits (Electrical Confined Space Hot Work) in Non-Mining areas?,HSE Officer,Contractor Supervisor,"SECMC Area In charge or their designate",Any safety staff,C
+Who is responsible for maintaining the evergreen list of competent personnel for PTW roles?,Operations team,Safety Representatives,"HSE Department",SECMC Administration,C
+Which of the following permits must be authorized by SECMC area in charge or announced designate due to their critical nature (for Non-Mining areas)?,Cold work permit,"Electrical and confined space permits",Excavation work permits,Lifting & rigging permits,B
+What must be discussed by the permit authorizer and receiver when a job involves chemicals?,Budget,Past incidents,Equipment usage history,"Material Safety Data Sheet (MSDS)",D
+For Mining O&M who can nominate department engineers as Shift Engineers?,Site Supervisor,SECMC HSE Manager,"GM Operations",Maintenance Manager,C
+Who must co-sign the electrical work permits?,Admin Manager,"Electrical Engineer (from E&I Department)",Shift Supervisor,Authorized Rigger,B
+Which of the following is NOT listed as a type of work permit in the procedure?,Cold work permit,Hot work permit,"Vehicle movement permit",Electrical work permit,C
+What must the Permit Initiator ensure is in place before taking the permit for authorization?,Only tools and PPE,Only risk assessment,"JSA and rescue plan (where applicable)",Supervisor's verbal approval,C
+What is the Permit Initiator required to do regarding simultaneous operations?,Avoid them completely,Assign additional workers,"Identify hazards and ensure risks are controlled",Inform only the contractor,C
+When must the Permit Initiator check the worksite for compliance?,Only at the beginning,Once a day,"Frequently throughout the work",After completion only,C
+The area operator receives the work permit from:,Contractor Safety Officer,PTW Committee,HSE Department,"Maintenance Engineer / Leadman",D

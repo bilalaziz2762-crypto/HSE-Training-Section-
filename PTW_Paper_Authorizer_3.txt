@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+Which of the following must be ensured before entry into a confined space for hot work?,Painting of equipment,Fire tender on standby,Issuance of cold work permit,"Isolation and tagging",D
+What is a mandatory fire control requirement during hot jobs in confined spaces?,Smoke detectors,"Firefighting measures (extinguishers, hoses, etc.)",CCTV coverage,Cold water shower nearby,B
+What type of vacuum cleaner should be used to clean coal dust before hot work?,Manual broom,Electric domestic vacuum,"Ex-Rated (ATEX) vacuum cleaner",Air blower,C
+If Ex-rated vacuum cleaners are not feasible what is the alternative cleaning method?,Blowing with compressed air,"Hosing down and allowing to drain",Covering dust with tarp,Spraying chemical suppressants,B
+Why is it important to control sparks and molten metal during cutting/welding in coal storage areas?,They create noise pollution,They can damage equipment,"They can ignite flammable material at a distance",They make area dirty,C
+Which type of tools should be used in hazardous dust areas to avoid ignition?,Steel hammers,Wooden handles,"Non-ferrous and intrinsically safe tools",Gasoline-powered tools,C
+Why is ventilation run before hot work near coal storage areas?,To clear out smoke,To cool down equipment,"To remove airborne dust or leaked gases",To test fan functionality,C
+How long should fire watch remain after completion of hot work?,10 minutes,15 minutes,30 minutes,Until lunch break,C
+What is the main purpose of deploying fire watch after hot work?,Monitoring equipment usage,"Ensuring no smoldering or heating remains",Observing worker performance,Keeping record of work completion,B
+What is mandatory before any hot work is started inside a confined space like a fuel tank or coal silo?,Firefighting equipment,Electrical isolation,"Job Safety Analysis (JSA)",Spark-proof clothing,C
+Blazing and soldering operations fall under hot work category.,Use PPE only,Install lighting,"Ensure isolation and tagging",Spray water,C
+Which tool type is recommended for hazardous dust areas?,Standard electric tools,"Non-ferrous, intrinsically safe tools",High-power drills,Gas-powered welding torches,B
+Why is ventilation system run before hot work starts near coal areas?,To cool down workers,To clear visible smoke,To circulate fresh paint smell,"To remove any dangerous airborne dust or gases",D
+What must be ensured after completing the hot work?,Equipment is collected,"Area is inspected for smoldering",Shift is over,Job card is signed,B
+How long must the fire watch remain after hot work completion?,10 minutes,20 minutes,30 minutes,Until lunch break,C
+What is the main hazard of cutting and welding near coal dust?,Heat stress,Eye irritation,Dust allergy,"Risk of explosion due to airborne dust ignition",D
+Which firefighting equipment must be available near hot work?,Any extinguisher available,"Equipment as per site fire risk (extinguisher, blanket, water hose)",Bucket of water only,Fire exit sign,B
+What must be ensured before proceeding with hot work in coal storage area if vacuum cleaning is not possible?,Postpone the job,"Spray area with water and allow it to drain",Inform admin office,Proceed anyway,B
+What should be the first action before entering a confined space for hot work?,Wait for supervisor,Sign the logbook,"Ensure cleaning and purging",Test tools,C
+Why should potential spark travel distance be considered during hot work?,For budgeting safety costs,For estimating tool requirement,"To prevent ignition of distant flammable material",To reduce workload,C
+Excavation with powered equipment is prohibited within how many feet of underground cable/pipes?,2 ft,3 ft,4 ft,5 ft,C
+If the excavation continues more than one day with no job scope change which statement is true?,"Permit must be renewed daily","No need for daily co-signing by Electrical Dept.",Permit expires in 24 hours,Security must sign daily,B
+Can red concrete be cut without permission?,Yes,Only at night,Only after informing Safety,"No, written approval from Electrical Manager is required",D
+Where underground utilities are suspected what method is required?,Use heavy machines,Use jackhammers,"Manual digging with hand tools",Use concrete cutters,C
+Spoil piles must be placed at least how far from the edge of the excavation?,1 ft,0.6 m (2 ft),3 ft,0.3 m (1 ft),B
+Shoring is required in excavations deeper than:,2 ft,4 ft,3.5 ft,6 inches,C
+Excavations closer to a wall than their depth must be:,Filled immediately,Left open,"Shored or excavated with slope",Approved by management,C
+Excavated areas not worked on for 2 days must be:,Refilled,Left open,"Inspected before re-entry",Reported to HR,C
+What distance must be maintained between excavation equipment and excavation edge?,0.5 m or 1.5 ft,"2 m or depth of excavation (whichever is greater)",1 m only,No restriction,B
+Excavations greater than 5 ft require:,Security fencing only,Only barricading,"Confined Space Entry Work Permit",Daily toolbox talk,C
+What is the minimum distance spoil piles must be kept from the excavation edge?,1 meter,0.6 meters,1.5 feet,No restriction,B
+What type of permit is needed for excavation deeper than 5 feet?,Cold Work Permit,Electrical Work Permit,"Confined Space Entry Permit",Hot Work Permit,C
+Excavation permit must not be issued without:,Cement bags,PPE checklist,"Layout and services clearance",Excavator driver,C
+Which department handles Master Layout Clearance?,Admin,Procurement,"Design/Utility Layout",HR,C
+What is the preferred condition for performing electrical work?,On live equipment,With external power,"On de-energized circuits",With backup supply,C
+What procedure must be followed before disconnecting power for electrical work?,Fire watch only,Earthing procedure,Ground resistance testing,"LOTOTO (Lock-out, Tag-out, Try-out)",D
+Who can authorize electrical work permits on de-energized circuits up to 220V?,Safety Officer,Electrical Engineer,"Permit Authorizer (AM & Above)",GM E&I,C
+Who must co-sign work permits for de-energized circuits from 440V to 1000V?,GM Operations,Permit Coordinator,Electrical Engineer,Fire Watch,C
+What voltage range includes equipment like buffer pumps and welding plants?,Below 220V,110V only,220V to 440V,"440V to 1000V",D
+Who must authorize high voltage de-energized circuit work above 1000V (e.g. transformers)?,Safety Supervisor,"Manager Utilities + Electrical Engineer",Technician + Safety Officer,HSE Manager,B

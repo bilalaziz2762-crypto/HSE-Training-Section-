@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+How long should fire watch remain after completion of hot work?,10 minutes,15 minutes,30 minutes,Until lunch break,C
+What is the main purpose of deploying fire watch after hot work?,Monitoring equipment usage,"Ensuring no smoldering or heating remains",Observing worker performance,Keeping record of work completion,B
+What is mandatory before any hot work is started inside a confined space like a fuel tank or coal silo?,Firefighting equipment,Electrical isolation,"Job Safety Analysis (JSA)",Spark-proof clothing,C
+Blazing and soldering operations fall under hot work category.,Use PPE only,Install lighting,"Ensure isolation and tagging",Spray water,C
+Why is ventilation system run before hot work starts near coal areas?,To cool down workers,To clear visible smoke,To circulate fresh paint smell,"To remove any dangerous airborne dust or gases",D
+What must be ensured after completing the hot work?,Equipment is collected,"Area is inspected for smoldering",Shift is over,Job card is signed,B
+What must be ensured before proceeding with hot work in coal storage area if vacuum cleaning is not possible?,Postpone the job,"Spray area with water and allow it to drain",Inform admin office,Proceed anyway,B
+At what minimum depth is an Excavation Work Permit required?,3 inches,6 inches,12 inches,4 inches,B
+Who must co-sign the Excavation Work Permit before starting the work?,Safety Officer only,Deputy Manager-Electrical only,"Master Layout Custodian, IT, Security & Deputy Manager-Electrical",HSE Engineer and HR,C
+What should be the initial method of digging near red concrete?,Use excavator,"Use hand tools cautiously",Jackhammer allowed,Direct power tools,B
+Spoil piles must be placed at least how far from the edge of the excavation?,1 ft,0.6 m (2 ft),3 ft,0.3 m (1 ft),B
+What is required during nighttime excavations?,Warning cones only,"Blinking warning lights and adequate lighting",Security personnel,Sirens,B
+Excavations closer to a wall than their depth must be:,Filled immediately,Left open,"Shored or excavated with slope",Approved by management,C
+Which materials can be used for shoring if wooden planks are unavailable?,3/8 inches Plastic sheets,3/8 inches Glass panels,"3/8 inches steel sheets and scaffolding planks",3/8 inches Sandbags,C
+Excavations greater than 5 ft require:,Security fencing only,Only barricading,"Confined Space Entry Work Permit",Daily toolbox talk,C
+Who must co-sign the excavation permit besides Safety?,Store In charge,HR Officer,"Electrical, IT, Security",Medical Officer,C
+When is shoring or sloping mandatory?,Depth > 2 ft,If excavation is near trees,When depth exceeds wall distance,Any time supervisor feels,C
+Before issuing an Electrical Work Permit what must be confirmed first?,The cost of equipment,"Whether the equipment is energized or de-energized",Technician availability,Voltage type,B
+Who must co-sign work permits for de-energized circuits from 440V to 1000V?,GM Operations,Permit Coordinator,Electrical Engineer,Fire Watch,C
+Which one is not a type of live circuit work allowed without co-signing of Electrical Engineer?,Testing operation of control circuit,Bulb replacement,Circuit phasing,"High voltage transmission line",D
+Who must authorize high voltage de-energized circuit work above 1000V (e.g. transformers)?,Safety Supervisor,"Manager Utilities + Electrical Engineer",Technician + Safety Officer,HSE Manager,B
+When working on energized HV/LV equipment (as last resort) who must authorize?,Safety Officer,Department Manager,"General Manager + Manager E&I",Any AM Level Officer,C
+In live electrical work situations whose presence is mandatory at site?,Electrician,HSE Supervisor,Permit Coordinator,"Electrical Engineer (DM/AM E&I)",D
+Which of the following jobs always requires an Electrical Work Permit?,Greasing of motor,Welding near a DB,"Work near live electrical lines",Visual inspection of panel,C
+What is the required co-signing authority for work on de-energized circuits in classified areas?,Permit Coordinator,Electrical Supervisor only,"Respective Managers or their designate",Area Supervisor,C
+For live circuit work like clamp-on current testing who is the authorizing person?,GM E&I,Electrical Engineer only,"Any AM & Above Permit Authorizer",Safety Representative,C
+For energized HV/LV work who must authorize and co-sign the permit?,Area Supervisor and Safety Officer,DM & AM (Mechanical),"Relevant GM and Manager E&I",Permit Coordinator and HSE Head,C
+What is the Limited Approach Boundary for fixed circuit parts at 480V AC?,0.3 m,1.5 m,1.0 m (3 ft 6 in),Avoid contact,C
+At 15 kV AC what is the Restricted Approach Boundary for exposed fixed parts?,2 ft 2 in (0.7 m),1.5 ft,3 ft,Avoid contact,A
+For DC voltage between 301V to 1kV what is the Restricted Approach Boundary for fixed parts?,1.5 ft,1.0 ft (0.3 m),Avoid contact,0.7 m,B
+What is the Limited Approach Boundary to exposed movable conductor for 301V–1kV (DC)?,0.3 m,3.0 m (10 ft),1.5 ft,Not specified,B
+What defines proximity work near live circuits?,Work directly touching live wires,"Work near energized but exposed conductors",Work at any voltage level,Any electrical work,B
+What is NOT considered an isolation device?,Disconnect switch,Manual circuit breaker,Push button,Fuse removal,C
+Isolation is considered complete when:,Equipment is turned off,Control devices are locked,"No control device can energize equipment",Tags are placed,C
+What should be done before work begins after isolation?,Sign the PTW,Check the weather,Try to energize the equipment,Ask supervisor,C
+What is the minimum hydraulic isolation method?,"Double block and bleed",Lock out only,Single block valve,Blind flange,C
+When is single block valve NOT acceptable?,For low-risk routine work,Equipment flushing,"Toxic material involved",Line draining,C
+Double block and bleed requires:,One valve only,"Two valves and a bleed valve",Electric isolation,Hose flushing,B
+What should you verify before removing isolation?,Supervisor presence,Lock colors,"No personnel in danger zone",Time,C
+Which of the following is NOT a valid isolation method?,Disconnect switch,Selector switch,Manual breaker,Removing fuse,B

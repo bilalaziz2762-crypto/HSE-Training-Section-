@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+What is the requirement before a scaffolding-related permit can be issued?,MSDS review,Co-sign from Operations Manager,"Scaffold must be certified and yellow tag affixed",Verbal approval from HSE,C
+According to SECMC protocol what color tag must be affixed to a certified scaffold?,Red,Blue,Yellow,Green,C
+What shall be conducted before issuing a work permit for jobs requiring hazard identification?,Audit,Toolbox Talk,Job Safety Analysis (JSA),Pre-task meeting,C
+In Non-Mining areas who is required to verify safety controls during site visit and counter-sign the permit?,Area In-Charge,Safety Representative,"SECMC Maintenance Engineer / Leadman",Admin Officer,C
+What is true regarding permits and equipment?,One permit can be used for multiple pieces of equipment,One permit covers all site activities,"Each equipment has its own individual permit",Permit is not needed for equipment,C
+Who must co-sign the electrical work permits?,Admin Manager,"Electrical Engineer (from E&I Department)",Shift Supervisor,Authorized Rigger,B
+How many types of work permits are mentioned in SECMC procedure?,4,8,6,5,C
+Who can authorize non-critical permits in Mining areas?,Only SECMC staff,Contractor's authorized person,Only Admin department,Third-party consultant,B
+What is required for someone to serve as leadman in Admin offices or residential areas?,Must be from Admin department,Should be a contractor only,"Must be officially nominated and trained as per Section 11",Must hold a first-aid certificate,C
+What is the condition to initiate authorize and receive permits at SECMC?,"Must be certified competent by HSE department",Must have NEBOSH certification,Must be HSE Manager,Must be at least 10 years experienced,A
+What is the first step a Permit Initiator must take before filling a work permit?,Conduct training,"Visit the site and identify potential hazards",Call the supervisor,Issue a JSA,B
+What must the Permit Initiator ensure is in place before taking the permit for authorization?,Only tools and PPE,Only risk assessment,"JSA and rescue plan (where applicable)",Supervisor's verbal approval,C
+What is the Permit Initiator required to do regarding simultaneous operations?,Avoid them completely,Assign additional workers,"Identify hazards and ensure risks are controlled",Inform only the contractor,C
+Who must the Permit Initiator communicate the work permit information to?,Only workers on site,Only supervisors,"All involved in the work and those affected by it",Emergency team only,C
+Before work begins what must the Permit Initiator confirm?,Permit is signed by the manager,"All resources and permit conditions are met",The area is evacuated,Site inspection is done by HSE team,B
+When must the Permit Initiator check the worksite for compliance?,Only at the beginning,Once a day,Frequently throughout the work,After completion only,C
+What should the Permit Initiator confirm after work completion?,Report is submitted,"Site is returned to a safe condition",Team is debriefed,Photos are taken,B
+What types of isolation must the Permit Initiator ensure before starting the job?,Only electrical,"Electrical, mechanical, and process",Manual and physical,Equipment-only isolation,B
+What must be checked before work to confirm no hazards remain?,Temperature,Lighting,Noise levels,"Stored energy and other hazards",D
+What action can a Permit Initiator take if unsafe work is observed?,Inform management only,"Suspend the permit and correct the violations",Ignore minor issues,Cancel the permit permanently,B
+Who is responsible for applying isolations locks and tags before the start of maintenance work?,Area Operator,Maintenance Engineer,Permit Initiator,PTW Coordinator,A
+Before handing over the equipment/site to the maintenance team the area operator must:,Complete the work alone,Remove all isolation tags,"Prepare the equipment/site appropriately",Wait for verbal confirmation only,C
+The area operator receives the work permit from:,Contractor Safety Officer,PTW Committee,HSE Department,"Maintenance Engineer / Leadman",D
+What must the area operator verify before handing over the site to the maintenance team?,Equipment is already operational,"Work permit checks are in place",Toolbox is returned,Equipment is locked permanently,B
+Once the job is completed what is the area operator's responsibility regarding site conditions?,"Ensure housekeeping has been properly done",Inspect and sign the timesheet,Restart the equipment immediately,Replace the locks on equipment,A
+What must be done by the area operator if the job remains incomplete?,Remove all tags and locks,Ignore the pending tasks,"Coordinate with permit initiator and authorizer",Restart the job without permission,C
+If the job is incomplete what should the area operator ensure about the locks?,Locks are discarded,Locks are removed without record,Locks are not used,"Locks are intact",D
+What action is NOT part of the area operator's responsibility?,Preparing the equipment/site,Applying isolation and tags,"Performing maintenance work",Verifying permit checks,C
+Who is accountable for the sanctity of all controls and precautions in a work permit?,Safety Officer,Permit Authorizer,Site Supervisor,Area Operator,B
+What is the role of the permit authorizer in relation to non-routine and critical jobs?,Leave them to the maintenance team,Ensure they are delayed until safe,Only monitor from a distance,"Ensure they are well planned and safely performed",D
+The permit authorizer must monitor the implementation of the work permit procedure in:,Their own shift only,Contractor functions only,"Both their function and contractor counterparts",The entire company,C
+What operational precautions must the permit authorizer verify before work starts?,Budget approval,HR compliance,"Drainage isolation purging blinding ventilation etc.",Procurement status,C
+Who verifies that UEL and LEL tests are conducted as per PTW procedure?,Permit Initiator,Maintenance Engineer,HSE Inspector,Permit Authorizer,D
+What should the permit authorizer do if the permit is incorrectly issued in their area?,Approve anyway,Return it without checking,"Verify and correct the issuance",Ask operator to revise it later,C
+What is the primary responsibility of the permit authorizer regarding job hazards and isolations?,Approve permit without review,"Ensure all hazards and precautions are reviewed and in place",Focus only on documentation,Only check if the job is critical,B
+The permit authorizer must verify that which of the following tests are conducted as per the procedure?,Pressure and vibration tests,Noise and humidity tests,"UEL and LEL tests",Weight and density tests,C
+Who is ultimately accountable for ensuring all safety precautions and controls are correctly applied before work starts?,Contractor Safety Officer,Job Performer,Permit Authorizer,Area Operator,C
+What should the permit authorizer do if unsure about PPE requirements for a specific job?,Approve permit without PPE,Ask contractor to decide,Ignore the requirement,"Refer to the HSE department for advice",D
+Which of the following is NOT a responsibility of the permit authorizer?,Monitoring permit implementation,"Applying isolation and locks",Verifying permit issuance,Ensuring safety of non-routine jobs,B
+The permit authorizer ensures that permits are issued:,Based on contractor's preference,With no checks,"With all hazards and precautions verified",Only during office hours,C

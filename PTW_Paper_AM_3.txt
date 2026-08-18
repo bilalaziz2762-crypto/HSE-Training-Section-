@@ -1,0 +1,41 @@
+Question,Option A,Option B,Option C,Option D,Correct Answer
+What does ALARP stand for?,All Levels Are Risk Protected,As Low As Reasonably Practicable,void Loss and Risk Process,At Lowest Authorized Risk Point,B
+Positive Isolation is:,Isolation marked with yellow paint,Isolation with tags multiple locks and clear communication,Partial shutdown of equipment,Verbal instruction only,B
+The Limited Approach Boundary:,Can be crossed by anyone,"Requires supervision or PPE for unqualified persons",Does not apply to confined spaces,Is for parking areas only,B
+What is the risk if someone enters a flash protection boundary unprotected?,Noise pollution,Sunburn,"Second-degree burns from arc flash",Slippery shoes,C
+Confined spaces are not designed for:,Tools,Continuous human occupancy,Storage,Water,B
+Who can initiate authorize and receive a work permit at SECMC site?,Any senior employee,Only Safety Officers,Only certified competent personnel,Department Manager only,C
+Who must co-sign the electrical work permits?,Admin Manager,Electrical Engineer (from E&I Department),Shift Supervisor,Authorized Rigger,B
+What must the Permit Initiator ensure is in place before taking the permit for authorization?,Only tools and PPE,Only risk assessment,"JSA and rescue plan (where applicable)",Supervisor's verbal approval,C
+What is the Permit Initiator required to do regarding simultaneous operations?,Avoid them completely,Assign additional workers,"Identify hazards and ensure risks are controlled",Inform only the contractor,C
+When must the Permit Initiator check the worksite for compliance?,Only at the beginning,Once a day,Frequently throughout the work,After completion only,C
+The area operator receives the work permit from:,Contractor Safety Officer,PTW Committee,HSE Department,Maintenance Engineer / Leadman,D
+What is the role of the permit authorizer in relation to non-routine and critical jobs?,Leave them to the maintenance team,Ensure they are delayed until safe,Only monitor from a distance,Ensure they are well planned and safely performed,D
+What operational precautions must the permit authorizer verify before work starts?,Budget approval,HR compliance,"Drainage isolation purging blinding ventilation etc.",Procurement status,C
+Who verifies that UEL and LEL tests are conducted as per PTW procedure?,Permit Initiator,Maintenance Engineer,HSE Inspector,Permit Authorizer,D
+What is the primary responsibility of the permit authorizer regarding job hazards and isolations?,Approve permit without review,"Ensure all hazards and precautions are reviewed and in place",Focus only on documentation,Only check if the job is critical,B
+What should the permit authorizer do if unsure about PPE requirements for a specific job?,Approve permit without PPE,Ask contractor to decide,Ignore the requirement,Refer to the HSE department for advice,D
+The permit authorizer ensures that permits are issued:,Based on contractor's preference,With no checks,"With all hazards and precautions verified",Only during office hours,C
+Who must conduct a joint visit of the job site along with the area operator and maintenance person?,Permit Receiver,Job performer,Safety auditor,Site in-charge,A
+What must the maintenance person do with the tools before using them?,Take any available tools,"Inspect and ensure tools are fit for use",Request new tools only,Use contractor-supplied tools only,B
+Which of the following jobs would typically require a cold work permit?,Welding of steel plates,Scaffold erection,Electrical cable pulling,Gas cutting,B
+For greasing of motors the appropriate permit is:,Electrical Work Permit,Cold Work Permit,Excavation Permit,No permit required,B
+Which of the following jobs would fall under cold work permit scope?,Flame cutting of metal sheet,Hydrotesting preparation,Live wire testing,Arc welding,B
+What is the purpose of a fall arrest system?,Prevent workers from slipping,Arrest a fall after it begins,Restrain movement to avoid a fall,Provide visibility at height,B
+When vertical lifelines are used for fall restraint what is the requirement?,A single lifeline for all workers,A double lifeline system,"Each worker must be attached to a separate lifeline",Lifelines are optional in fall restraint,C
+How often must scaffolds be inspected?,Every day,Weekly,"Every two weeks or after any alteration weather change or incident",Monthly,C
+What is the minimum proof-test tensile load for D-rings snap hooks and carabiners?,5000 pounds (22.2 kN),2000 pounds (8.8 kN),3600 pounds (16 kN),1800 pounds (8 kN),C
+Why must confined spaces like fuel tanks and silos be cleaned and purged before hot work?,To make space for tools,To reduce job duration,"To eliminate flammable vapors and ensure safety",To allow more workers inside,C
+Which of the following must be ensured before entry into a confined space for hot work?,Painting of equipment,Fire tender on standby,Issuance of cold work permit,Isolation and tagging,D
+If Ex-rated vacuum cleaners are not feasible what is the alternative cleaning method?,Blowing with compressed air,"Hosing down and allowing to drain",Covering dust with tarp,Spraying chemical suppressants,B
+Why is it important to control sparks and molten metal during cutting/welding in coal storage areas?,They create noise pollution,They can damage equipment,"They can ignite flammable material at a distance",They make area dirty,C
+How long should fire watch remain after completion of hot work?,10 minutes,15 minutes,30 minutes,Until lunch break,C
+What is the main purpose of deploying fire watch after hot work?,Monitoring equipment usage,"Ensuring no smoldering or heating remains",Observing worker performance,Keeping record of work completion,B
+What is mandatory before any hot work is started inside a confined space like a fuel tank or coal silo?,Firefighting equipment,Electrical isolation,Job Safety Analysis (JSA),Spark-proof clothing,C
+Blazing and soldering operations fall under hot work category.,Use PPE only,Install lighting,"Ensure isolation and tagging",Spray water,C
+Why is ventilation system run before hot work starts near coal areas?,To cool down workers,To clear visible smoke,To circulate fresh paint smell,"To remove any dangerous airborne dust or gases",D
+What must be ensured after completing the hot work?,Equipment is collected,"Area is inspected for smoldering",Shift is over,Job card is signed,B
+What must be ensured before proceeding with hot work in coal storage area if vacuum cleaning is not possible?,Postpone the job,"Spray area with water and allow it to drain",Inform admin office,Proceed anyway,B
+Spoil piles must be placed at least how far from the edge of the excavation?,1 ft,0.6 m (2 ft),3 ft,0.3 m (1 ft),B
+Excavations closer to a wall than their depth must be:,Filled immediately,Left open,"Shored or excavated with slope",Approved by management,C
+Excavations greater than 5 ft require:,Security fencing only,Only barricading,Confined Space Entry Work Permit,Daily toolbox talk,C
